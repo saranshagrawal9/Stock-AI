@@ -1,0 +1,45 @@
+
+# Node.js
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Yahoo Finance cache and temporary files
+.cache/
+**/.cache/
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Stock-Market--main/backend/.cache/
+**/.cache/
+
+# Yahoo Finance cache
+backend/.cache/
+**/.cache/
+
+# Database temporary files
+*.db-shm
+*.db-wal
